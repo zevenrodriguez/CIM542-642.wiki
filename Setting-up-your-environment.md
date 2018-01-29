@@ -11,3 +11,13 @@ The reason we use a text editor is that they allow use to write our code with no
 [Download Atom](https://atom.io/)
 
 [Intro to Atom and Github](https://vimeo.com/251367070)
+
+# Arduino IDE
+
+Arduino as well as the software comes with its own text editor that also allows you to upload to the arduino boards
+
+## [Arduino](https://www.arduino.cc/)
+
+### [Software](https://www.arduino.cc/en/Main/Software)
+
+### [Reference](https://www.arduino.cc/en/Reference/HomePage)
