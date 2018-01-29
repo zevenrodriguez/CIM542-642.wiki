@@ -15,5 +15,5 @@
   * Then list all the sensors in those electronics
   * Create a sensorwalk.md and place it in your hw folder
 * Create a sketch that turns on and off 3 LEDS. Create a stop light, blinker, or a cylon.
- * Create a week2 folder include your code as well as a readme.md linking an image and video of your project.
+ * Create a week3 folder include your code as well as a readme.md linking an image and video of your project.
   * Upload a video to youtube or vimeo and linking it to your week2 readme.md
