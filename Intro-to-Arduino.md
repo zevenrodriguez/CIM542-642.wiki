@@ -21,17 +21,17 @@
 ### Understanding a breadboard
 ![Understanding Breadboard](https://github.com/zevenrodriguez/CIM542-642/blob/master/Breadboard%20examples/breadboardbd.jpg)
 
-### Basic Breadboard Setup for with an Arduino
-![Basic Breadboard](https://github.com/zevenrodriguez/CIM542-642/blob/master/Breadboard%20examples/basic%20setup_bb.jpg)
-
 ### Arduino Diagram
 ![Arduino Diagram](https://blog.arduino.cc/wp-content/uploads/2012/05/ArduinoUno_R3_Pinouts_600.png)
+
+### Basic Breadboard Setup for with an Arduino
+![Basic Breadboard](https://github.com/zevenrodriguez/CIM542-642/blob/master/Breadboard%20examples/basic%20setup_bb.jpg)
 
 ### Connecting a LED to power
 ![Simple LED Setup](https://github.com/zevenrodriguez/CIM542-642/blob/master/Breadboard%20examples/basicLED_bb.jpg)
 
-###Basic Arduino LED
+### Basic Arduino LED
 
 ![Basic Arduino LED](https://github.com/zevenrodriguez/CIM542-642/blob/master/Breadboard%20examples/basicLEDArduino_bb.jpg)
 
-Open File>Examples>Basics>Blink
+#### Open File>Examples>Basics>Blink
