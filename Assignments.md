@@ -10,10 +10,15 @@
 
 ## Week 3. Homework
 
+* Do the Chapter 2: Space Ship Interface, In the Arduino Projects book. [Video Link](https://www.youtube.com/watch?v=xTXjsC78RSQ&index=2&list=PLT6rF_I5kknPf2qlVFlvH47qHvqvzkknd)
+ * Create a week3 folder include your code as well as a readme.md linking an image and video of your project, as well as a brief description on what you did in the assignment.
+  * Upload a video to youtube or vimeo and linking it to your week2 readme.md
+
+
+  ## Week 4. Homework
+
 * Sensor walk
  * Take 2 minutes and list all the electronics in your surroundings
   * Then list all the sensors in those electronics
   * Create a sensorwalk.md and place it in your hw folder
-* Do the Chapter 2: Space Ship Interface, In the Arduino Projects book. [Video Link](https://www.youtube.com/watch?v=xTXjsC78RSQ&index=2&list=PLT6rF_I5kknPf2qlVFlvH47qHvqvzkknd)
- * Create a week3 folder include your code as well as a readme.md linking an image and video of your project, as well as a brief description on what you did in the assignment.
-  * Upload a video to youtube or vimeo and linking it to your week2 readme.md
+* Make and Document the Love-O-Meter and Color Mixing Lamp
