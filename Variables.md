@@ -25,3 +25,16 @@ char - Single character, it encodes ascii value from -128 to 127.
 string/String comes in 2 flavors. They both hold a array of characters.
 
 string is in reference to a character array. String is an object. It contains functions that allow for basic String manipulation
+
+
+### Arrays
+
+[Array Types](https://github.com/zevenrodriguez/CIM542-642/blob/master/arduino/arrayTypes/arrayTypes.ino)
+
+[Reading Multiple Inputs and Output](https://github.com/zevenrodriguez/CIM542-642/blob/master/arduino/arrayInputOutput/arrayInputOutput.ino)
+
+[LED Sequence using Millis](https://github.com/zevenrodriguez/CIM542-642/blob/master/arduino/ledSquenceMillis/ledSquenceMillis.ino)
+
+[Sequencing Tones](https://github.com/zevenrodriguez/CIM542-642/blob/master/arduino/toneSequenceMillis/toneSequenceMillis.ino)
+
+[Sequencing Tones with Pitch File](https://github.com/zevenrodriguez/CIM542-642/tree/master/arduino/toneSequenceMillisWithPitch)
