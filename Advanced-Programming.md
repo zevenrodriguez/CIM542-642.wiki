@@ -3,6 +3,8 @@
 
 *By 1st Macguy314, reworked by Perhelion  German translation by Babakus [Public domain], via Wikimedia Commons*
 
+A state machine changes from one state to another in response to some external inputs; the change from one state to another is called a transition.
+
 # Changing states
 
 #### [Simple Counter](https://github.com/zevenrodriguez/CIM542-642/blob/master/arduino/buttonpressedCounter/buttonpressedCounter.ino)
