@@ -15,10 +15,15 @@
   * Upload a video to youtube or vimeo and linking it to your week2 readme.md
 
 
-  ## Week 4. Homework
+## Week 4. Homework
 
 * Sensor walk
  * Take 2 minutes and list all the electronics in your surroundings
   * Then list all the sensors in those electronics
   * Create a sensorwalk.md and place it in your hw folder
 * Make and Document the Love-O-Meter and Color Mixing Lamp
+
+
+## Week 5. Homework
+
+* Make and Document: Light Theremin and Digital Hourglass
