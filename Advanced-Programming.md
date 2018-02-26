@@ -30,5 +30,4 @@ The proper way to time your events on the arduino should be with millis. Remembe
 
 [Millis Fade Up and Down](https://github.com/zevenrodriguez/CIM542-642/blob/master/arduino/millisFadeUpDown/millisFadeUpDown.ino)
 
-
 [Mode Changer with LED and Fade](https://github.com/zevenrodriguez/CIM542-642/blob/master/arduino/ModeChangerFade/ModeChangerFade.ino)
