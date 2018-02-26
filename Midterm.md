@@ -5,9 +5,9 @@ For your midterm, create an interactive project that contains an clear input and
 ## Requirements
 
 * Create a folder for your midterm.
- * Include a readme.md in your folder.
- * Include your code.
- * Your project needs to be encased.
+  * Include a readme.md in your folder.
+  * Include your code.
+  * Your project needs to be encased.
 
 ### Questions
 
@@ -60,4 +60,4 @@ What needs work is a transition between when it is not being used and the user p
 
 ### If I had more times
 
-If I had more time I would add a small servo motor with a swipe and a piezo to signal the yes and no answer. I would still include the leds. I would also add transitions between actions mentioned about. 
+If I had more time I would add a small servo motor with a swipe and a piezo to signal the yes and no answer. I would still include the leds. I would also add transitions between actions mentioned about.
