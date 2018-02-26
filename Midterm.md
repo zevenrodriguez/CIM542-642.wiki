@@ -54,7 +54,7 @@ I wanted to create a small handheld project that allows a user to ask a yes and 
 
 When the user presses and releases the button, on the release I generate a random number between 1 and 2. If the number is 1, the yes led turns on and the red led turns off. If the number is 2, the no led turns on and the yes led, turns off.
 
-### What worked/did not works
+### What worked/did not work
 
 What needs work is a transition between when it is not being used and the user presses the button. Then the user pressed the button it should choose, then the light should stay on for 10 seconds, then turn off.
 
