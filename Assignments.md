@@ -46,3 +46,17 @@
 [Cross Jab](http://www.michelleboisson.com/nyuitp/tag/stupid-pet-trick/)
 
 [The Magic Crystal Mood Ball](http://itp.nyu.edu/~bms415/blog/2011/10/stupid-pet-trick/)
+
+
+### Week 11. Homework - Due April 2nd
+
+* Finish midterm documentation and case
+* Sign up for OnShape
+* Complete OnShape Tutorials
+  * [Fundamentals 2: Sketching](https://learn.onshape.com/courses/fundamentals-sketching)
+* Using your midterm case design use Onshape to create a 3D model. Measure your parts using a ruler or caliper.
+  * Create a 3dmodelAssignment.md file and document/screenshot your model. Write a brief blurb about your design and include any modifications or changes made from the original
+* Create a final folder.
+  * Create an ideas.md files
+  * Come up with 3 ideas/topics for a potential final project
+    * For each idea or topic, find a project or projects that influenced and include it in your ideas file
