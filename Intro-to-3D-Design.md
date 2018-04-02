@@ -33,3 +33,7 @@
 
 * [Cricut Site](https://home.cricut.com/cricut-maker)
 * [Cricut Design](https://design.cricut.com/)
+
+## Resources
+
+* [Paper Box Maker](http://www.templatemaker.nl/)
