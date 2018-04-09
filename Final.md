@@ -1,4 +1,4 @@
-# Final - Due May 5th - 1:30pm
+# Final - Due May 7th - 12pm
 
 For your Final, create an interactive project that contains an clear input and output.
 
